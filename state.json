@@ -4,7 +4,7 @@
     "BTC-1795791709-2294": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 95,
+      "bars_open": 96,
       "bars_to_activate": 0,
       "confidence": 71.06,
       "engine_name": "PRISM",
@@ -31,7 +31,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1795876200000,
+      "last_checked_candle_t": 1795877100000,
       "market_regime": "Strong Bear Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -12655,7 +12655,7 @@
     "vwap": 0.05242323290109331
   },
   "last_daily_summary_date": "2026-11-28",
-  "last_run_at": "2026-11-28T14:45:34.634675+00:00",
+  "last_run_at": "2026-11-28T15:01:51.877410+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -12851,7 +12851,7 @@
     "last_relief_at": null,
     "last_signal_at": "2026-11-28T13:45:32.854079+00:00",
     "relief_count": 0,
-    "scans_since_signal": 4
+    "scans_since_signal": 5
   },
   "trade_archive": {
     "features": [
