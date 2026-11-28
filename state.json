@@ -4,7 +4,7 @@
     "NEAR-1795886133-5460": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 0,
+      "bars_open": 1,
       "bars_to_activate": 0,
       "confidence": 71.39,
       "engine_name": "PRISM",
@@ -31,7 +31,7 @@
       "grade": "C",
       "higher_timeframe_alignment": true,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1795885200000,
+      "last_checked_candle_t": 1795886100000,
       "market_regime": "Strong Bear Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -77,6 +77,87 @@
         2.859113
       ],
       "telegram_message_id": 11011,
+      "timeframe": "15M",
+      "trend": "Bearish",
+      "win_probability": 0.4
+    },
+    "TAO-1795887044-2665": {
+      "activated": true,
+      "asset_class": "crypto",
+      "bars_open": 0,
+      "bars_to_activate": 0,
+      "confidence": 74.51,
+      "engine_name": "PRISM",
+      "engine_version": "1.1.6",
+      "entry": 181.19,
+      "entry_model": "market",
+      "exit_model": "full_exit_at_tp1",
+      "fired_features": [
+        "adx",
+        "atr_stop_quality",
+        "bos",
+        "breaker_block",
+        "cmf",
+        "donchian_channels",
+        "ema_stack",
+        "equal_highs_lows",
+        "fair_value_gap",
+        "liquidity_sweep",
+        "mitigation_block",
+        "rsi",
+        "sma_trend",
+        "vwap"
+      ],
+      "generated_at": "2026-11-28T17:30:43.252803+00:00",
+      "grade": "C",
+      "higher_timeframe_alignment": true,
+      "holding_time": "6-24 hours",
+      "last_checked_candle_t": 1795886100000,
+      "market_regime": "Breakout",
+      "position_sizing": {
+        "method": "fixed_risk_pct",
+        "notes": [
+          "Position trimmed to respect portfolio exposure cap."
+        ],
+        "risk_amount": 100.0,
+        "risk_pct_of_equity": 1.0,
+        "size_units": 13.797671
+      },
+      "reasons": [
+        "EMA stack bearish (20<50<200)",
+        "SMA50 below SMA200",
+        "Price below session VWAP",
+        "50-bar linear regression slope negative",
+        "Structure printing lower-highs/lower-lows",
+        "Internal structure aligned with external (major) structure",
+        "Close 181.19 broke below prior swing low 182.06 (BOS, continuation)",
+        "MACD histogram momentum: flat",
+        "Regular bullish RSI divergence at last two swing pivots",
+        "Hidden bearish RSI divergence at last two swing pivots",
+        "bearish breaker block supporting the setup",
+        "bearish mitigation block reacted to price"
+      ],
+      "risk_reward": 1.5,
+      "scores": {
+        "liquidity": 14.58,
+        "momentum": 6.12,
+        "risk": 4.43,
+        "structure": 13.11,
+        "trend": 26.61,
+        "volatility": 5.94,
+        "volume": 3.73
+      },
+      "signal": "SHORT",
+      "signal_id": "TAO-1795887044-2665",
+      "status": "Activated",
+      "stop_loss": 183.578513,
+      "symbol": "TAO",
+      "take_profit": [
+        177.60723,
+        175.218716,
+        171.635946
+      ],
+      "telegram_message_id": 11013,
       "timeframe": "15M",
       "trend": "Bearish",
       "win_probability": 0.4
@@ -12342,7 +12423,7 @@
         -1.0,
         -0.0659
       ],
-      "signals": 2,
+      "signals": 3,
       "timeouts": 2,
       "wins": 0
     }
@@ -12741,7 +12822,7 @@
     "vwap": 0.05242323290109331
   },
   "last_daily_summary_date": "2026-11-28",
-  "last_run_at": "2026-11-28T17:15:33.287975+00:00",
+  "last_run_at": "2026-11-28T17:30:44.199060+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -12804,7 +12885,7 @@
     },
     "TAO": {
       "losses": 4,
-      "signals": 9,
+      "signals": 10,
       "wins": 5
     },
     "XRP": {
@@ -12853,7 +12934,7 @@
   "per_regime_stats": {
     "Breakout": {
       "losses": 3,
-      "signals": 7,
+      "signals": 8,
       "wins": 4
     },
     "Compression": {
@@ -12936,7 +13017,7 @@
   },
   "starvation": {
     "last_relief_at": null,
-    "last_signal_at": "2026-11-28T17:15:33.269729+00:00",
+    "last_signal_at": "2026-11-28T17:30:44.183883+00:00",
     "relief_count": 0,
     "scans_since_signal": 0
   },
