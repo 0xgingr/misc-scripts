@@ -1,10 +1,91 @@
 {
   "account_equity_reference": 10000.0,
   "active_signals": {
+    "ETH-1795904132-5235": {
+      "activated": true,
+      "asset_class": "crypto",
+      "bars_open": 0,
+      "bars_to_activate": 0,
+      "confidence": 71.7,
+      "engine_name": "PRISM",
+      "engine_version": "1.1.6",
+      "entry": 1641.9,
+      "entry_model": "market",
+      "exit_model": "full_exit_at_tp1",
+      "fired_features": [
+        "atr_stop_quality",
+        "bollinger_bands",
+        "bos",
+        "breaker_block",
+        "ema_stack",
+        "equal_highs_lows",
+        "fair_value_gap",
+        "liquidity_sweep",
+        "macd",
+        "mitigation_block",
+        "order_block",
+        "rsi",
+        "sma_trend",
+        "vwap"
+      ],
+      "generated_at": "2026-11-28T22:15:28.316820+00:00",
+      "grade": "C",
+      "higher_timeframe_alignment": true,
+      "holding_time": "12-48 hours",
+      "last_checked_candle_t": 1795903200000,
+      "market_regime": "Low Volatility",
+      "position_sizing": {
+        "method": "fixed_risk_pct",
+        "notes": [
+          "Position trimmed to respect portfolio exposure cap."
+        ],
+        "risk_amount": 100.0,
+        "risk_pct_of_equity": 1.0,
+        "size_units": 1.522626
+      },
+      "reasons": [
+        "EMA stack bearish (20<50<200)",
+        "SMA50 below SMA200",
+        "Price below session VWAP",
+        "50-bar linear regression slope negative",
+        "Structure printing lower-highs/lower-lows",
+        "Internal structure aligned with external (major) structure",
+        "Close 1641.9 broke below prior swing low 1642.3 (BOS, continuation)",
+        "MACD histogram momentum: accelerating",
+        "Hidden bearish RSI divergence at last two swing pivots",
+        "Fresh bearish order block supporting the setup",
+        "bearish breaker block supporting the setup",
+        "bearish mitigation block reacted to price"
+      ],
+      "risk_reward": 1.5,
+      "scores": {
+        "liquidity": 14.85,
+        "momentum": 8.76,
+        "risk": 4.7,
+        "structure": 14.14,
+        "trend": 23.7,
+        "volatility": 5.54,
+        "volume": 0.0
+      },
+      "signal": "SHORT",
+      "signal_id": "ETH-1795904132-5235",
+      "status": "Activated",
+      "stop_loss": 1644.097207,
+      "symbol": "ETH",
+      "take_profit": [
+        1638.60419,
+        1636.406983,
+        1633.111173
+      ],
+      "telegram_message_id": 11017,
+      "timeframe": "15M",
+      "trend": "Bearish",
+      "win_probability": 0.4
+    },
     "LINK-1795891534-1415": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 13,
+      "bars_open": 14,
       "bars_to_activate": 0,
       "confidence": 72.78,
       "engine_name": "PRISM",
@@ -32,7 +113,7 @@
       "grade": "C",
       "higher_timeframe_alignment": true,
       "holding_time": "12-48 hours",
-      "last_checked_candle_t": 1795902300000,
+      "last_checked_candle_t": 1795903200000,
       "market_regime": "Low Volatility",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -85,7 +166,7 @@
     "NEAR-1795886133-5460": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 19,
+      "bars_open": 20,
       "bars_to_activate": 0,
       "confidence": 71.39,
       "engine_name": "PRISM",
@@ -112,7 +193,7 @@
       "grade": "C",
       "higher_timeframe_alignment": true,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1795902300000,
+      "last_checked_candle_t": 1795903200000,
       "market_regime": "Strong Bear Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -165,7 +246,7 @@
     "TAO-1795887044-2665": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 18,
+      "bars_open": 19,
       "bars_to_activate": 0,
       "confidence": 74.51,
       "engine_name": "PRISM",
@@ -193,7 +274,7 @@
       "grade": "C",
       "higher_timeframe_alignment": true,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1795902300000,
+      "last_checked_candle_t": 1795903200000,
       "market_regime": "Breakout",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -12504,7 +12585,7 @@
         -1.0,
         -0.0659
       ],
-      "signals": 4,
+      "signals": 5,
       "timeouts": 2,
       "wins": 0
     }
@@ -12903,7 +12984,7 @@
     "vwap": 0.05242323290109331
   },
   "last_daily_summary_date": "2026-11-28",
-  "last_run_at": "2026-11-28T22:01:42.688267+00:00",
+  "last_run_at": "2026-11-28T22:15:32.452806+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -12934,7 +13015,7 @@
     },
     "ETH": {
       "losses": 2,
-      "signals": 5,
+      "signals": 6,
       "timeouts": 1,
       "wins": 2
     },
@@ -13036,7 +13117,7 @@
     },
     "Low Volatility": {
       "losses": 5,
-      "signals": 12,
+      "signals": 13,
       "wins": 6
     },
     "Mean Reversion": {
@@ -13098,9 +13179,9 @@
   },
   "starvation": {
     "last_relief_at": null,
-    "last_signal_at": "2026-11-28T18:45:34.746866+00:00",
+    "last_signal_at": "2026-11-28T22:15:32.435032+00:00",
     "relief_count": 0,
-    "scans_since_signal": 13
+    "scans_since_signal": 0
   },
   "trade_archive": {
     "features": [
