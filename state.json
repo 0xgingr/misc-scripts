@@ -4,7 +4,7 @@
     "BTC-1795791709-2294": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 90,
+      "bars_open": 91,
       "bars_to_activate": 0,
       "confidence": 71.06,
       "engine_name": "PRISM",
@@ -31,7 +31,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1795871700000,
+      "last_checked_candle_t": 1795872600000,
       "market_regime": "Strong Bear Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -78,6 +78,86 @@
       "timeframe": "15M",
       "trend": "Bearish",
       "win_probability": 0.4429
+    },
+    "ZEC-1795873532-2548": {
+      "activated": true,
+      "asset_class": "crypto",
+      "bars_open": 0,
+      "bars_to_activate": 0,
+      "confidence": 70.61,
+      "engine_name": "PRISM",
+      "engine_version": "1.1.6",
+      "entry": 712.34,
+      "entry_model": "market",
+      "exit_model": "full_exit_at_tp1",
+      "fired_features": [
+        "adx",
+        "atr_stop_quality",
+        "bollinger_bands",
+        "bos",
+        "breaker_block",
+        "cmf",
+        "donchian_channels",
+        "ema_stack",
+        "equal_highs_lows",
+        "fair_value_gap",
+        "liquidity_sweep",
+        "mitigation_block",
+        "vwap"
+      ],
+      "generated_at": "2026-11-28T13:45:30.104056+00:00",
+      "grade": "C",
+      "higher_timeframe_alignment": true,
+      "holding_time": "6-24 hours",
+      "last_checked_candle_t": 1795872600000,
+      "market_regime": "Strong Bear Trend",
+      "position_sizing": {
+        "method": "fixed_risk_pct",
+        "notes": [
+          "Position trimmed to respect portfolio exposure cap."
+        ],
+        "risk_amount": 100.0,
+        "risk_pct_of_equity": 1.0,
+        "size_units": 3.50956
+      },
+      "reasons": [
+        "EMA stack bearish (20<50<200)",
+        "SMA50 above SMA200",
+        "Price below session VWAP",
+        "50-bar linear regression slope negative",
+        "Structure printing lower-highs/lower-lows",
+        "Internal structure aligned with external (major) structure",
+        "Close 712.34 broke below prior swing low 716.89 (BOS, continuation)",
+        "MACD histogram momentum: flat",
+        "bearish breaker block supporting the setup",
+        "bearish mitigation block reacted to price",
+        "Aligned bearish fair value gap present",
+        "Equal highs/lows liquidity swept in the direction of the setup"
+      ],
+      "risk_reward": 1.5,
+      "scores": {
+        "liquidity": 11.81,
+        "momentum": 0.0,
+        "risk": 4.63,
+        "structure": 13.53,
+        "trend": 31.25,
+        "volatility": 6.16,
+        "volume": 3.24
+      },
+      "signal": "SHORT",
+      "signal_id": "ZEC-1795873532-2548",
+      "status": "Activated",
+      "stop_loss": 722.362183,
+      "symbol": "ZEC",
+      "take_profit": [
+        697.306725,
+        687.284541,
+        672.251266
+      ],
+      "telegram_message_id": 11009,
+      "timeframe": "15M",
+      "trend": "Bearish",
+      "win_probability": 0.4143
     }
   },
   "breaker": {
@@ -12169,7 +12249,7 @@
       "rr_list": [
         0.0804
       ],
-      "signals": 0,
+      "signals": 1,
       "timeouts": 1,
       "wins": 0
     }
@@ -12568,7 +12648,7 @@
     "vwap": 0.05263157894736842
   },
   "last_daily_summary_date": "2026-11-28",
-  "last_run_at": "2026-11-28T13:30:48.146848+00:00",
+  "last_run_at": "2026-11-28T13:45:32.870603+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -12640,7 +12720,7 @@
     },
     "ZEC": {
       "losses": 3,
-      "signals": 8,
+      "signals": 9,
       "wins": 5
     },
     "xyz:BRENTOIL": {
@@ -12725,7 +12805,7 @@
     },
     "Strong Bear Trend": {
       "losses": 33,
-      "signals": 77,
+      "signals": 78,
       "timeouts": 3,
       "wins": 40
     },
@@ -12762,9 +12842,9 @@
   },
   "starvation": {
     "last_relief_at": null,
-    "last_signal_at": "2026-11-27T17:15:32.630363+00:00",
+    "last_signal_at": "2026-11-28T13:45:32.854079+00:00",
     "relief_count": 0,
-    "scans_since_signal": 81
+    "scans_since_signal": 0
   },
   "trade_archive": {
     "features": [
