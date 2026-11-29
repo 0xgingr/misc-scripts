@@ -2,11 +2,11 @@
   "account_equity_reference": 10000.0,
   "active_signals": {},
   "breaker": {
-    "reason": null,
+    "reason": "Drawdown circuit breaker triggered: 11.99% (limit 10.00%).",
     "rebaselined_at": "2026-11-18T15:00:48.204331+00:00",
-    "status": "ok",
-    "trip_count": 1,
-    "tripped_at": null
+    "status": "tripped",
+    "trip_count": 2,
+    "tripped_at": "2026-11-29T22:00:41.122672+00:00"
   },
   "closed_signals": [
     {
@@ -13367,7 +13367,7 @@
     "vwap": 0.05263157894736842
   },
   "last_daily_summary_date": "2026-11-29",
-  "last_run_at": "2026-11-29T21:45:32.508726+00:00",
+  "last_run_at": "2026-11-29T22:01:41.821205+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -13564,7 +13564,7 @@
     "last_relief_at": null,
     "last_signal_at": "2026-11-29T20:15:42.102531+00:00",
     "relief_count": 0,
-    "scans_since_signal": 6
+    "scans_since_signal": 7
   },
   "trade_archive": {
     "features": [
