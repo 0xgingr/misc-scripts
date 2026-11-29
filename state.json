@@ -4,7 +4,7 @@
     "BNB-1795977933-3838": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 0,
+      "bars_open": 1,
       "bars_to_activate": 0,
       "confidence": 71.36,
       "engine_name": "PRISM",
@@ -32,7 +32,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1795977000000,
+      "last_checked_candle_t": 1795977900000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -82,10 +82,89 @@
       "trend": "Bullish",
       "win_probability": 0.4143
     },
+    "xyz:GOLD-1795978902-4808": {
+      "activated": true,
+      "asset_class": "precious_metal",
+      "bars_open": 0,
+      "bars_to_activate": 0,
+      "confidence": 70.73,
+      "engine_name": "PRISM",
+      "engine_version": "1.1.6",
+      "entry": 3670.5,
+      "entry_model": "market",
+      "exit_model": "full_exit_at_tp1",
+      "fired_features": [
+        "adx",
+        "bollinger_bands",
+        "bos",
+        "breaker_block",
+        "ema_stack",
+        "fair_value_gap",
+        "liquidity_sweep",
+        "macd",
+        "mitigation_block",
+        "rsi",
+        "sma_trend",
+        "vwap"
+      ],
+      "generated_at": "2026-11-29T19:00:42.002144+00:00",
+      "grade": "C",
+      "higher_timeframe_alignment": true,
+      "holding_time": "6-24 hours",
+      "last_checked_candle_t": 1795977900000,
+      "market_regime": "Strong Bull Trend",
+      "position_sizing": {
+        "method": "fixed_risk_pct",
+        "notes": [
+          "Position trimmed to respect portfolio exposure cap."
+        ],
+        "risk_amount": 100.0,
+        "risk_pct_of_equity": 1.0,
+        "size_units": 0.681106
+      },
+      "reasons": [
+        "EMA stack bullish (20>50>200)",
+        "SMA50 above SMA200",
+        "Price above session VWAP",
+        "50-bar linear regression slope positive",
+        "Structure printing higher-highs/higher-lows",
+        "Internal structure aligned with external (major) structure",
+        "Close 3670.5 broke above prior swing high 3669.7 (BOS, continuation)",
+        "MACD histogram momentum: accelerating",
+        "Regular bearish RSI divergence at last two swing pivots",
+        "bullish breaker block supporting the setup",
+        "bullish mitigation block reacted to price",
+        "Aligned bullish fair value gap present"
+      ],
+      "risk_reward": 1.5,
+      "scores": {
+        "liquidity": 11.73,
+        "momentum": 8.33,
+        "risk": 2.92,
+        "structure": 12.61,
+        "trend": 31.25,
+        "volatility": 3.89,
+        "volume": 0.0
+      },
+      "signal": "LONG",
+      "signal_id": "xyz:GOLD-1795978902-4808",
+      "status": "Activated",
+      "stop_loss": 3663.937851,
+      "symbol": "xyz:GOLD",
+      "take_profit": [
+        3680.343223,
+        3686.905371,
+        3696.748594
+      ],
+      "telegram_message_id": 11048,
+      "timeframe": "15M",
+      "trend": "Bullish",
+      "win_probability": 0.4143
+    },
     "xyz:SILVER-1795963532-5808": {
       "activated": true,
       "asset_class": "precious_metal",
-      "bars_open": 16,
+      "bars_open": 17,
       "bars_to_activate": 0,
       "confidence": 70.91,
       "engine_name": "PRISM",
@@ -114,7 +193,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1795977000000,
+      "last_checked_candle_t": 1795977900000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -12791,7 +12870,7 @@
         -1.0,
         1.5
       ],
-      "signals": 2,
+      "signals": 3,
       "wins": 1
     }
   },
@@ -13189,7 +13268,7 @@
     "vwap": 0.05263157894736842
   },
   "last_daily_summary_date": "2026-11-29",
-  "last_run_at": "2026-11-29T18:45:33.847333+00:00",
+  "last_run_at": "2026-11-29T19:01:42.865819+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -13278,7 +13357,7 @@
     },
     "xyz:GOLD": {
       "losses": 5,
-      "signals": 10,
+      "signals": 11,
       "timeouts": 1,
       "wins": 4
     },
@@ -13353,7 +13432,7 @@
     },
     "Strong Bull Trend": {
       "losses": 14,
-      "signals": 20,
+      "signals": 21,
       "wins": 4
     },
     "Weak Trend": {
@@ -13384,7 +13463,7 @@
   },
   "starvation": {
     "last_relief_at": null,
-    "last_signal_at": "2026-11-29T18:45:33.829327+00:00",
+    "last_signal_at": "2026-11-29T19:01:42.848293+00:00",
     "relief_count": 0,
     "scans_since_signal": 0
   },
