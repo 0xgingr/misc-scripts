@@ -4,7 +4,7 @@
     "TAO-1795887044-2665": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 48,
+      "bars_open": 49,
       "bars_to_activate": 0,
       "confidence": 74.51,
       "engine_name": "PRISM",
@@ -32,7 +32,7 @@
       "grade": "C",
       "higher_timeframe_alignment": true,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1795929300000,
+      "last_checked_candle_t": 1795930200000,
       "market_regime": "Breakout",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -13020,7 +13020,7 @@
     "vwap": 0.05263157894736842
   },
   "last_daily_summary_date": "2026-11-28",
-  "last_run_at": "2026-11-29T05:30:41.740817+00:00",
+  "last_run_at": "2026-11-29T05:45:34.178876+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -13217,7 +13217,7 @@
     "last_relief_at": null,
     "last_signal_at": "2026-11-28T22:15:32.435032+00:00",
     "relief_count": 0,
-    "scans_since_signal": 28
+    "scans_since_signal": 29
   },
   "trade_archive": {
     "features": [
