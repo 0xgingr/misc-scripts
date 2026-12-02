@@ -4,7 +4,7 @@
     "xyz:GOLD-1796179534-3910": {
       "activated": true,
       "asset_class": "precious_metal",
-      "bars_open": 0,
+      "bars_open": 1,
       "bars_to_activate": 0,
       "confidence": 71.63,
       "engine_name": "PRISM",
@@ -31,7 +31,7 @@
       "grade": "C",
       "higher_timeframe_alignment": true,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1796178600000,
+      "last_checked_candle_t": 1796179500000,
       "market_regime": "Strong Bear Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -13573,7 +13573,7 @@
     "vwap": 0.048587286696982694
   },
   "last_daily_summary_date": "2026-12-01",
-  "last_run_at": "2026-12-02T02:45:34.359596+00:00",
+  "last_run_at": "2026-12-02T03:01:42.001673+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -13770,7 +13770,7 @@
     "last_relief_at": null,
     "last_signal_at": "2026-12-02T02:45:34.343952+00:00",
     "relief_count": 0,
-    "scans_since_signal": 0
+    "scans_since_signal": 1
   },
   "trade_archive": {
     "features": [
