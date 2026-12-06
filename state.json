@@ -1,6 +1,168 @@
 {
   "account_equity_reference": 10000.0,
-  "active_signals": {},
+  "active_signals": {
+    "xyz:COPPER-1796568336-7669": {
+      "activated": true,
+      "asset_class": "commodity",
+      "bars_open": 0,
+      "bars_to_activate": 0,
+      "confidence": 70.06,
+      "engine_name": "PRISM",
+      "engine_version": "1.1.6",
+      "entry": 5.6833,
+      "entry_model": "market",
+      "exit_model": "full_exit_at_tp1",
+      "fired_features": [
+        "bollinger_bands",
+        "bos",
+        "breaker_block",
+        "cmf",
+        "donchian_channels",
+        "ema_stack",
+        "fair_value_gap",
+        "liquidity_sweep",
+        "mitigation_block",
+        "order_block",
+        "rsi",
+        "sma_trend",
+        "vwap"
+      ],
+      "generated_at": "2026-12-06T14:45:33.163332+00:00",
+      "grade": "C",
+      "higher_timeframe_alignment": false,
+      "holding_time": "6-24 hours",
+      "last_checked_candle_t": 1796567400000,
+      "market_regime": "Breakout",
+      "position_sizing": {
+        "method": "fixed_risk_pct",
+        "notes": [
+          "Position trimmed to respect portfolio exposure cap."
+        ],
+        "risk_amount": 100.0,
+        "risk_pct_of_equity": 1.0,
+        "size_units": 439.885278
+      },
+      "reasons": [
+        "EMA stack bullish (20>50>200)",
+        "SMA50 above SMA200",
+        "Price above session VWAP",
+        "50-bar linear regression slope positive",
+        "Structure printing higher-highs/higher-lows",
+        "Internal structure aligned with external (major) structure",
+        "Close 5.6833 broke above prior swing high 5.6793 (BOS, continuation)",
+        "MACD histogram momentum: flat",
+        "Fresh bullish order block supporting the setup",
+        "bullish breaker block supporting the setup",
+        "bullish mitigation block reacted to price",
+        "Aligned bullish fair value gap present"
+      ],
+      "risk_reward": 1.5,
+      "scores": {
+        "liquidity": 14.63,
+        "momentum": 3.06,
+        "risk": 2.88,
+        "structure": 12.29,
+        "trend": 26.15,
+        "volatility": 7.32,
+        "volume": 3.73
+      },
+      "signal": "LONG",
+      "signal_id": "xyz:COPPER-1796568336-7669",
+      "status": "Activated",
+      "stop_loss": 5.673246,
+      "symbol": "xyz:COPPER",
+      "take_profit": [
+        5.69838,
+        5.708434,
+        5.723514
+      ],
+      "telegram_message_id": 11318,
+      "timeframe": "15M",
+      "trend": "Bullish",
+      "win_probability": 0.3857
+    },
+    "xyz:XYZ100-1796568335-4407": {
+      "activated": true,
+      "asset_class": "index",
+      "bars_open": 0,
+      "bars_to_activate": 0,
+      "confidence": 74.13,
+      "engine_name": "PRISM",
+      "engine_version": "1.1.6",
+      "entry": 27083.0,
+      "entry_model": "market",
+      "exit_model": "full_exit_at_tp1",
+      "fired_features": [
+        "adx",
+        "atr_stop_quality",
+        "bos",
+        "breaker_block",
+        "cmf",
+        "donchian_channels",
+        "ema_stack",
+        "equal_highs_lows",
+        "fair_value_gap",
+        "liquidity_sweep",
+        "macd",
+        "mitigation_block",
+        "obv",
+        "sma_trend"
+      ],
+      "generated_at": "2026-12-06T14:45:30.587700+00:00",
+      "grade": "C",
+      "higher_timeframe_alignment": false,
+      "holding_time": "6-24 hours",
+      "last_checked_candle_t": 1796567400000,
+      "market_regime": "Breakout",
+      "position_sizing": {
+        "method": "fixed_risk_pct",
+        "notes": [
+          "Position trimmed to respect portfolio exposure cap."
+        ],
+        "risk_amount": 100.0,
+        "risk_pct_of_equity": 1.0,
+        "size_units": 0.092309
+      },
+      "reasons": [
+        "SMA50 above SMA200",
+        "Price below session VWAP",
+        "50-bar linear regression slope positive",
+        "Structure printing higher-highs/higher-lows",
+        "Internal structure aligned with external (major) structure",
+        "Close 27083 broke above prior swing high 26888 (BOS, continuation)",
+        "MACD histogram momentum: accelerating",
+        "Regular bearish RSI divergence at last two swing pivots",
+        "Hidden bullish RSI divergence at last two swing pivots",
+        "bullish breaker block supporting the setup",
+        "bullish mitigation block reacted to price",
+        "Aligned bullish fair value gap present"
+      ],
+      "risk_reward": 1.5,
+      "scores": {
+        "liquidity": 14.63,
+        "momentum": 5.53,
+        "risk": 1.77,
+        "structure": 12.68,
+        "trend": 26.25,
+        "volatility": 6.34,
+        "volume": 6.92
+      },
+      "signal": "LONG",
+      "signal_id": "xyz:XYZ100-1796568335-4407",
+      "status": "Activated",
+      "stop_loss": 26815.478863,
+      "symbol": "xyz:XYZ100",
+      "take_profit": [
+        27484.281706,
+        27751.802843,
+        28153.084548
+      ],
+      "telegram_message_id": 11317,
+      "timeframe": "15M",
+      "trend": "Bullish",
+      "win_probability": 0.3857
+    }
+  },
   "breaker": {
     "reason": null,
     "rebaselined_at": "2026-12-01T22:00:43.768597+00:00",
@@ -13314,7 +13476,7 @@
       "feature_adjustments_count": 1,
       "losses": 0,
       "rr_list": [],
-      "signals": 0,
+      "signals": 2,
       "wins": 0
     }
   },
@@ -13712,7 +13874,7 @@
     "vwap": 0.05263157894736842
   },
   "last_daily_summary_date": "2026-12-06",
-  "last_run_at": "2026-12-06T14:30:43.627502+00:00",
+  "last_run_at": "2026-12-06T14:45:36.622708+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -13795,7 +13957,7 @@
     },
     "xyz:COPPER": {
       "losses": 1,
-      "signals": 5,
+      "signals": 6,
       "timeouts": 1,
       "wins": 3
     },
@@ -13817,14 +13979,14 @@
     },
     "xyz:XYZ100": {
       "losses": 6,
-      "signals": 10,
+      "signals": 11,
       "wins": 4
     }
   },
   "per_regime_stats": {
     "Breakout": {
       "losses": 3,
-      "signals": 8,
+      "signals": 10,
       "wins": 5
     },
     "Compression": {
@@ -13907,9 +14069,9 @@
   },
   "starvation": {
     "last_relief_at": "2026-12-06T01:01:44.136783+00:00",
-    "last_signal_at": "2026-12-03T00:45:32.552203+00:00",
+    "last_signal_at": "2026-12-06T14:45:36.604639+00:00",
     "relief_count": 1,
-    "scans_since_signal": 343
+    "scans_since_signal": 0
   },
   "trade_archive": {
     "features": [
