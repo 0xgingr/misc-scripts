@@ -1,6 +1,88 @@
 {
   "account_equity_reference": 10000.0,
-  "active_signals": {},
+  "active_signals": {
+    "xyz:GOLD-1797223541-6696": {
+      "activated": true,
+      "asset_class": "precious_metal",
+      "bars_open": 0,
+      "bars_to_activate": 0,
+      "confidence": 71.64,
+      "engine_name": "PRISM",
+      "engine_version": "1.1.6",
+      "entry": 3703.0,
+      "entry_model": "market",
+      "exit_model": "full_exit_at_tp1",
+      "fired_features": [
+        "adx",
+        "atr_stop_quality",
+        "bollinger_bands",
+        "bos",
+        "breaker_block",
+        "ema_stack",
+        "equal_highs_lows",
+        "fair_value_gap",
+        "liquidity_sweep",
+        "macd",
+        "mitigation_block",
+        "order_block",
+        "sma_trend",
+        "vwap"
+      ],
+      "generated_at": "2026-12-14T04:45:37.899999+00:00",
+      "grade": "C",
+      "higher_timeframe_alignment": true,
+      "holding_time": "6-24 hours",
+      "last_checked_candle_t": 1797222600000,
+      "market_regime": "Strong Bear Trend",
+      "position_sizing": {
+        "method": "fixed_risk_pct",
+        "notes": [
+          "Position trimmed to respect portfolio exposure cap."
+        ],
+        "risk_amount": 100.0,
+        "risk_pct_of_equity": 1.0,
+        "size_units": 0.675128
+      },
+      "reasons": [
+        "EMA stack bearish (20<50<200)",
+        "SMA50 below SMA200",
+        "Price below session VWAP",
+        "50-bar linear regression slope negative",
+        "Structure printing lower-highs/lower-lows",
+        "Internal structure aligned with external (major) structure",
+        "Close 3703 broke below prior swing low 3704.5 (BOS, continuation)",
+        "MACD histogram momentum: accelerating",
+        "Regular bullish RSI divergence at last two swing pivots",
+        "Fresh bearish order block supporting the setup",
+        "bearish breaker block supporting the setup",
+        "bearish mitigation block reacted to price"
+      ],
+      "risk_reward": 1.5,
+      "scores": {
+        "liquidity": 10.63,
+        "momentum": 4.17,
+        "risk": 4.63,
+        "structure": 13.89,
+        "trend": 31.25,
+        "volatility": 7.08,
+        "volume": 0.0
+      },
+      "signal": "SHORT",
+      "signal_id": "xyz:GOLD-1797223541-6696",
+      "status": "Activated",
+      "stop_loss": 3707.238576,
+      "symbol": "xyz:GOLD",
+      "take_profit": [
+        3696.642136,
+        3692.40356,
+        3686.045696
+      ],
+      "telegram_message_id": 11510,
+      "timeframe": "15M",
+      "trend": "Bearish",
+      "win_probability": 0.3429
+    }
+  },
   "breaker": {
     "reason": null,
     "rebaselined_at": "2026-12-01T22:00:43.768597+00:00",
@@ -14282,7 +14364,7 @@
       "rr_list": [
         -1.0
       ],
-      "signals": 1,
+      "signals": 2,
       "wins": 0
     }
   },
@@ -14680,7 +14762,7 @@
     "vwap": 0.05263157894736842
   },
   "last_daily_summary_date": "2026-12-13",
-  "last_run_at": "2026-12-14T04:30:37.957171+00:00",
+  "last_run_at": "2026-12-14T04:45:41.460960+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -14769,7 +14851,7 @@
     },
     "xyz:GOLD": {
       "losses": 6,
-      "signals": 12,
+      "signals": 13,
       "timeouts": 1,
       "wins": 5
     },
@@ -14838,7 +14920,7 @@
     },
     "Strong Bear Trend": {
       "losses": 38,
-      "signals": 84,
+      "signals": 85,
       "timeouts": 4,
       "wins": 42
     },
@@ -14875,9 +14957,9 @@
   },
   "starvation": {
     "last_relief_at": "2026-12-13T10:01:53.325317+00:00",
-    "last_signal_at": "2026-12-14T00:30:37.753391+00:00",
+    "last_signal_at": "2026-12-14T04:45:41.444068+00:00",
     "relief_count": 3,
-    "scans_since_signal": 16
+    "scans_since_signal": 0
   },
   "trade_archive": {
     "features": [
