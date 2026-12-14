@@ -4,7 +4,7 @@
     "xyz:COPPER-1797225333-2202": {
       "activated": true,
       "asset_class": "commodity",
-      "bars_open": 0,
+      "bars_open": 1,
       "bars_to_activate": 0,
       "confidence": 76.18,
       "engine_name": "PRISM",
@@ -32,7 +32,7 @@
       "grade": "C",
       "higher_timeframe_alignment": true,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1797224400000,
+      "last_checked_candle_t": 1797225300000,
       "market_regime": "Expansion",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -14859,7 +14859,7 @@
     "vwap": 0.04524988881160886
   },
   "last_daily_summary_date": "2026-12-13",
-  "last_run_at": "2026-12-14T05:15:33.827984+00:00",
+  "last_run_at": "2026-12-14T05:30:37.376280+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -15056,7 +15056,7 @@
     "last_relief_at": "2026-12-13T10:01:53.325317+00:00",
     "last_signal_at": "2026-12-14T05:15:33.803369+00:00",
     "relief_count": 3,
-    "scans_since_signal": 0
+    "scans_since_signal": 1
   },
   "trade_archive": {
     "features": [
