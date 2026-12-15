@@ -14871,7 +14871,7 @@
     "vwap": 0.04220823394906537
   },
   "last_daily_summary_date": "2026-12-15",
-  "last_run_at": "2026-12-15T14:01:51.108566+00:00",
+  "last_run_at": "2026-12-15T14:15:35.422044+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -15068,7 +15068,7 @@
     "last_relief_at": "2026-12-13T10:01:53.325317+00:00",
     "last_signal_at": "2026-12-14T05:15:33.803369+00:00",
     "relief_count": 3,
-    "scans_since_signal": 131
+    "scans_since_signal": 132
   },
   "trade_archive": {
     "features": [
