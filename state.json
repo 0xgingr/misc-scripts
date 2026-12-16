@@ -14475,6 +14475,14 @@
       "rr_list": [],
       "signals": 0,
       "wins": 0
+    },
+    "2026-12-16": {
+      "feature_adjustments": [],
+      "feature_adjustments_count": 0,
+      "losses": 0,
+      "rr_list": [],
+      "signals": 0,
+      "wins": 0
     }
   },
   "daily_stats_archive": {
@@ -14871,7 +14879,7 @@
     "vwap": 0.04220823394906537
   },
   "last_daily_summary_date": "2026-12-15",
-  "last_run_at": "2026-12-15T23:45:30.673327+00:00",
+  "last_run_at": "2026-12-16T00:01:44.984356+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -15068,7 +15076,7 @@
     "last_relief_at": "2026-12-13T10:01:53.325317+00:00",
     "last_signal_at": "2026-12-14T05:15:33.803369+00:00",
     "relief_count": 3,
-    "scans_since_signal": 170
+    "scans_since_signal": 171
   },
   "trade_archive": {
     "features": [
