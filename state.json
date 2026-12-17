@@ -4,7 +4,7 @@
     "AAVE-1797490907-1468": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 18,
+      "bars_open": 19,
       "bars_to_activate": 0,
       "confidence": 71.49,
       "engine_name": "PRISM",
@@ -32,7 +32,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1797506100000,
+      "last_checked_candle_t": 1797507000000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -85,7 +85,7 @@
     "XRP-1797500737-9926": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 7,
+      "bars_open": 8,
       "bars_to_activate": 0,
       "confidence": 70.89,
       "engine_name": "PRISM",
@@ -113,7 +113,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1797506100000,
+      "last_checked_candle_t": 1797507000000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -15583,7 +15583,7 @@
     "vwap": 0.0503043880411763
   },
   "last_daily_summary_date": "2026-12-17",
-  "last_run_at": "2026-12-17T11:30:41.069578+00:00",
+  "last_run_at": "2026-12-17T11:45:41.174124+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -15780,7 +15780,7 @@
     "last_relief_at": "2026-12-17T05:30:52.311457+00:00",
     "last_signal_at": "2026-12-17T09:45:37.792060+00:00",
     "relief_count": 4,
-    "scans_since_signal": 7
+    "scans_since_signal": 8
   },
   "trade_archive": {
     "features": [
