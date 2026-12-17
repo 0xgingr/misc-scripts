@@ -4,7 +4,7 @@
     "AAVE-1797490907-1468": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 5,
+      "bars_open": 6,
       "bars_to_activate": 0,
       "confidence": 71.49,
       "engine_name": "PRISM",
@@ -32,7 +32,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1797494400000,
+      "last_checked_candle_t": 1797495300000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -85,7 +85,7 @@
     "AVAX-1797486336-9795": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 10,
+      "bars_open": 11,
       "bars_to_activate": 0,
       "confidence": 76.49,
       "engine_name": "PRISM",
@@ -116,7 +116,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1797494400000,
+      "last_checked_candle_t": 1797495300000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -166,10 +166,94 @@
       "trend": "Bullish",
       "win_probability": 0.3571
     },
+    "TAO-1797496243-8018": {
+      "activated": true,
+      "asset_class": "crypto",
+      "bars_open": 0,
+      "bars_to_activate": 0,
+      "confidence": 74.1,
+      "engine_name": "PRISM",
+      "engine_version": "1.1.6",
+      "entry": 158.81,
+      "entry_model": "market",
+      "exit_model": "full_exit_at_tp1",
+      "fired_features": [
+        "adx",
+        "atr_stop_quality",
+        "bollinger_bands",
+        "bos",
+        "breaker_block",
+        "cmf",
+        "donchian_channels",
+        "ema_stack",
+        "equal_highs_lows",
+        "fair_value_gap",
+        "liquidity_sweep",
+        "macd",
+        "mitigation_block",
+        "obv",
+        "order_block",
+        "sma_trend",
+        "vwap"
+      ],
+      "generated_at": "2026-12-17T08:30:42.423001+00:00",
+      "grade": "C",
+      "higher_timeframe_alignment": false,
+      "holding_time": "6-24 hours",
+      "last_checked_candle_t": 1797495300000,
+      "market_regime": "Strong Bull Trend",
+      "position_sizing": {
+        "method": "fixed_risk_pct",
+        "notes": [
+          "Position trimmed to respect portfolio exposure cap."
+        ],
+        "risk_amount": 100.0,
+        "risk_pct_of_equity": 1.0,
+        "size_units": 15.742082
+      },
+      "reasons": [
+        "EMA stack bullish (20>50>200)",
+        "SMA50 above SMA200",
+        "Price above session VWAP",
+        "50-bar linear regression slope positive",
+        "Structure printing higher-highs/higher-lows",
+        "Internal structure aligned with external (major) structure",
+        "Close 158.81 broke above prior swing high 158.56 (BOS, continuation)",
+        "MACD histogram momentum: accelerating",
+        "Fresh bullish order block supporting the setup",
+        "bullish breaker block supporting the setup",
+        "bullish mitigation block reacted to price",
+        "Aligned bullish fair value gap present"
+      ],
+      "risk_reward": 1.5,
+      "scores": {
+        "liquidity": 10.63,
+        "momentum": 4.17,
+        "risk": 1.85,
+        "structure": 13.89,
+        "trend": 31.25,
+        "volatility": 6.3,
+        "volume": 6.02
+      },
+      "signal": "LONG",
+      "signal_id": "TAO-1797496243-8018",
+      "status": "Activated",
+      "stop_loss": 157.215586,
+      "symbol": "TAO",
+      "take_profit": [
+        161.201621,
+        162.796034,
+        165.187655
+      ],
+      "telegram_message_id": 11712,
+      "timeframe": "15M",
+      "trend": "Bullish",
+      "win_probability": 0.3714
+    },
     "xyz:SILVER-1797486337-8235": {
       "activated": true,
       "asset_class": "precious_metal",
-      "bars_open": 10,
+      "bars_open": 11,
       "bars_to_activate": 0,
       "confidence": 71.57,
       "engine_name": "PRISM",
@@ -195,7 +279,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1797494400000,
+      "last_checked_candle_t": 1797495300000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -14825,7 +14909,7 @@
       "rr_list": [
         1.5
       ],
-      "signals": 4,
+      "signals": 5,
       "wins": 1
     }
   },
@@ -15223,7 +15307,7 @@
     "vwap": 0.05263157894736842
   },
   "last_daily_summary_date": "2026-12-17",
-  "last_run_at": "2026-12-17T08:15:33.758820+00:00",
+  "last_run_at": "2026-12-17T08:30:43.563352+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -15286,7 +15370,7 @@
     },
     "TAO": {
       "losses": 5,
-      "signals": 11,
+      "signals": 12,
       "wins": 6
     },
     "XRP": {
@@ -15387,7 +15471,7 @@
     },
     "Strong Bull Trend": {
       "losses": 22,
-      "signals": 30,
+      "signals": 31,
       "wins": 5
     },
     "Weak Trend": {
@@ -15418,9 +15502,9 @@
   },
   "starvation": {
     "last_relief_at": "2026-12-17T05:30:52.311457+00:00",
-    "last_signal_at": "2026-12-17T07:01:47.057495+00:00",
+    "last_signal_at": "2026-12-17T08:30:43.545462+00:00",
     "relief_count": 4,
-    "scans_since_signal": 5
+    "scans_since_signal": 0
   },
   "trade_archive": {
     "features": [
