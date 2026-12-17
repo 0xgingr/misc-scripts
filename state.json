@@ -1,6 +1,170 @@
 {
   "account_equity_reference": 10000.0,
-  "active_signals": {},
+  "active_signals": {
+    "AVAX-1797486336-9795": {
+      "activated": true,
+      "asset_class": "crypto",
+      "bars_open": 0,
+      "bars_to_activate": 0,
+      "confidence": 76.49,
+      "engine_name": "PRISM",
+      "engine_version": "1.1.6",
+      "entry": 5.8426,
+      "entry_model": "market",
+      "exit_model": "full_exit_at_tp1",
+      "fired_features": [
+        "adx",
+        "atr_stop_quality",
+        "bollinger_bands",
+        "bos",
+        "cmf",
+        "donchian_channels",
+        "ema_stack",
+        "equal_highs_lows",
+        "fair_value_gap",
+        "liquidity_sweep",
+        "macd",
+        "mitigation_block",
+        "obv",
+        "order_block",
+        "rsi",
+        "sma_trend",
+        "vwap"
+      ],
+      "generated_at": "2026-12-17T05:45:33.488716+00:00",
+      "grade": "C",
+      "higher_timeframe_alignment": false,
+      "holding_time": "6-24 hours",
+      "last_checked_candle_t": 1797485400000,
+      "market_regime": "Strong Bull Trend",
+      "position_sizing": {
+        "method": "fixed_risk_pct",
+        "notes": [
+          "Position trimmed to respect portfolio exposure cap."
+        ],
+        "risk_amount": 100.0,
+        "risk_pct_of_equity": 1.0,
+        "size_units": 427.891692
+      },
+      "reasons": [
+        "EMA stack bullish (20>50>200)",
+        "SMA50 above SMA200",
+        "Price above session VWAP",
+        "50-bar linear regression slope positive",
+        "Structure printing higher-highs/higher-lows",
+        "Internal structure aligned with external (major) structure",
+        "Close 5.8426 broke above prior swing high 5.8402 (BOS, continuation)",
+        "MACD histogram momentum: accelerating",
+        "Regular bearish RSI divergence at last two swing pivots",
+        "Fresh bullish order block supporting the setup",
+        "bullish mitigation block reacted to price",
+        "Aligned bullish fair value gap present"
+      ],
+      "risk_reward": 1.5,
+      "scores": {
+        "liquidity": 8.85,
+        "momentum": 8.33,
+        "risk": 1.85,
+        "structure": 13.89,
+        "trend": 31.25,
+        "volatility": 6.3,
+        "volume": 6.02
+      },
+      "signal": "LONG",
+      "signal_id": "AVAX-1797486336-9795",
+      "status": "Activated",
+      "stop_loss": 5.787888,
+      "symbol": "AVAX",
+      "take_profit": [
+        5.924669,
+        5.979381,
+        6.06145
+      ],
+      "telegram_message_id": 11697,
+      "timeframe": "15M",
+      "trend": "Bullish",
+      "win_probability": 0.3571
+    },
+    "xyz:SILVER-1797486337-8235": {
+      "activated": true,
+      "asset_class": "precious_metal",
+      "bars_open": 0,
+      "bars_to_activate": 0,
+      "confidence": 71.57,
+      "engine_name": "PRISM",
+      "engine_version": "1.1.6",
+      "entry": 43.06,
+      "entry_model": "market",
+      "exit_model": "full_exit_at_tp1",
+      "fired_features": [
+        "adx",
+        "atr_stop_quality",
+        "bollinger_bands",
+        "bos",
+        "donchian_channels",
+        "ema_stack",
+        "equal_highs_lows",
+        "fair_value_gap",
+        "liquidity_sweep",
+        "macd",
+        "mitigation_block",
+        "rsi"
+      ],
+      "generated_at": "2026-12-17T05:45:33.921492+00:00",
+      "grade": "C",
+      "higher_timeframe_alignment": false,
+      "holding_time": "6-24 hours",
+      "last_checked_candle_t": 1797485400000,
+      "market_regime": "Strong Bull Trend",
+      "position_sizing": {
+        "method": "fixed_risk_pct",
+        "notes": [
+          "Position trimmed to respect portfolio exposure cap."
+        ],
+        "risk_amount": 100.0,
+        "risk_pct_of_equity": 1.0,
+        "size_units": 58.058523
+      },
+      "reasons": [
+        "EMA stack bullish (20>50>200)",
+        "SMA50 below SMA200",
+        "Price below session VWAP",
+        "50-bar linear regression slope positive",
+        "Structure printing higher-highs/higher-lows",
+        "Internal structure aligned with external (major) structure",
+        "Close 43.06 broke above prior swing high 43.009 (BOS, continuation)",
+        "MACD histogram momentum: accelerating",
+        "Hidden bullish RSI divergence at last two swing pivots",
+        "bullish mitigation block reacted to price",
+        "Aligned bullish fair value gap present",
+        "Equal highs/lows liquidity swept in the direction of the setup"
+      ],
+      "risk_reward": 1.5,
+      "scores": {
+        "liquidity": 11.81,
+        "momentum": 10.46,
+        "risk": 1.85,
+        "structure": 13.51,
+        "trend": 27.64,
+        "volatility": 6.3,
+        "volume": 0.0
+      },
+      "signal": "LONG",
+      "signal_id": "xyz:SILVER-1797486337-8235",
+      "status": "Activated",
+      "stop_loss": 42.800232,
+      "symbol": "xyz:SILVER",
+      "take_profit": [
+        43.449652,
+        43.70942,
+        44.099072
+      ],
+      "telegram_message_id": 11698,
+      "timeframe": "15M",
+      "trend": "Bullish",
+      "win_probability": 0.3571
+    }
+  },
   "breaker": {
     "reason": null,
     "rebaselined_at": "2026-12-01T22:00:43.768597+00:00",
@@ -14491,7 +14655,7 @@
       "feature_adjustments_count": 1,
       "losses": 0,
       "rr_list": [],
-      "signals": 0,
+      "signals": 2,
       "wins": 0
     }
   },
@@ -14889,7 +15053,7 @@
     "vwap": 0.05263157894736842
   },
   "last_daily_summary_date": "2026-12-16",
-  "last_run_at": "2026-12-17T05:30:52.329358+00:00",
+  "last_run_at": "2026-12-17T05:45:37.627810+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -14899,7 +15063,7 @@
     },
     "AVAX": {
       "losses": 4,
-      "signals": 5,
+      "signals": 6,
       "wins": 1
     },
     "BNB": {
@@ -14984,7 +15148,7 @@
     },
     "xyz:SILVER": {
       "losses": 9,
-      "signals": 12,
+      "signals": 13,
       "wins": 3
     },
     "xyz:SP500": {
@@ -15053,7 +15217,7 @@
     },
     "Strong Bull Trend": {
       "losses": 22,
-      "signals": 26,
+      "signals": 28,
       "wins": 4
     },
     "Weak Trend": {
@@ -15084,9 +15248,9 @@
   },
   "starvation": {
     "last_relief_at": "2026-12-17T05:30:52.311457+00:00",
-    "last_signal_at": "2026-12-14T05:15:33.803369+00:00",
+    "last_signal_at": "2026-12-17T05:45:37.610422+00:00",
     "relief_count": 4,
-    "scans_since_signal": 289
+    "scans_since_signal": 0
   },
   "trade_archive": {
     "features": [
