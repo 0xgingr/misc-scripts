@@ -1,10 +1,91 @@
 {
   "account_equity_reference": 10000.0,
   "active_signals": {
+    "AVAX-1797815737-6684": {
+      "activated": true,
+      "asset_class": "crypto",
+      "bars_open": 0,
+      "bars_to_activate": 0,
+      "confidence": 70.51,
+      "engine_name": "PRISM",
+      "engine_version": "1.1.6",
+      "entry": 5.8956,
+      "entry_model": "market",
+      "exit_model": "full_exit_at_tp1",
+      "fired_features": [
+        "adx",
+        "atr_stop_quality",
+        "bollinger_bands",
+        "bos",
+        "breaker_block",
+        "donchian_channels",
+        "ema_stack",
+        "equal_highs_lows",
+        "fair_value_gap",
+        "liquidity_sweep",
+        "mitigation_block",
+        "obv",
+        "order_block",
+        "sma_trend"
+      ],
+      "generated_at": "2026-12-21T01:15:35.358103+00:00",
+      "grade": "C",
+      "higher_timeframe_alignment": true,
+      "holding_time": "6-24 hours",
+      "last_checked_candle_t": 1797814800000,
+      "market_regime": "Strong Bear Trend",
+      "position_sizing": {
+        "method": "fixed_risk_pct",
+        "notes": [
+          "Position trimmed to respect portfolio exposure cap."
+        ],
+        "risk_amount": 100.0,
+        "risk_pct_of_equity": 1.0,
+        "size_units": 424.045051
+      },
+      "reasons": [
+        "EMA stack bearish (20<50<200)",
+        "SMA50 below SMA200",
+        "Price above session VWAP",
+        "50-bar linear regression slope negative",
+        "Structure printing lower-highs/lower-lows",
+        "Internal structure aligned with external (major) structure",
+        "Close 5.8956 broke below prior swing low 5.8992 (BOS, continuation)",
+        "MACD histogram momentum: decelerating",
+        "Fresh bearish order block supporting the setup",
+        "bearish breaker block supporting the setup",
+        "bearish mitigation block reacted to price",
+        "Aligned bearish fair value gap present"
+      ],
+      "risk_reward": 1.5,
+      "scores": {
+        "liquidity": 11.81,
+        "momentum": 0.0,
+        "risk": 2.92,
+        "structure": 13.89,
+        "trend": 31.25,
+        "volatility": 7.87,
+        "volume": 2.78
+      },
+      "signal": "SHORT",
+      "signal_id": "AVAX-1797815737-6684",
+      "status": "Activated",
+      "stop_loss": 5.985664,
+      "symbol": "AVAX",
+      "take_profit": [
+        5.760505,
+        5.670441,
+        5.535346
+      ],
+      "telegram_message_id": 11872,
+      "timeframe": "15M",
+      "trend": "Bearish",
+      "win_probability": 0.3571
+    },
     "NEAR-1797806734-4091": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 9,
+      "bars_open": 10,
       "bars_to_activate": 0,
       "confidence": 73.15,
       "engine_name": "PRISM",
@@ -33,7 +114,7 @@
       "grade": "C",
       "higher_timeframe_alignment": true,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1797813900000,
+      "last_checked_candle_t": 1797814800000,
       "market_regime": "Strong Bear Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -15417,7 +15498,7 @@
       "feature_adjustments_count": 0,
       "losses": 0,
       "rr_list": [],
-      "signals": 0,
+      "signals": 1,
       "wins": 0
     }
   },
@@ -15815,7 +15896,7 @@
     "vwap": 0.05263157894736842
   },
   "last_daily_summary_date": "2026-12-20",
-  "last_run_at": "2026-12-21T01:01:49.063356+00:00",
+  "last_run_at": "2026-12-21T01:15:37.997639+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -15826,7 +15907,7 @@
     },
     "AVAX": {
       "losses": 4,
-      "signals": 6,
+      "signals": 7,
       "wins": 2
     },
     "BNB": {
@@ -15974,7 +16055,7 @@
     },
     "Strong Bear Trend": {
       "losses": 39,
-      "signals": 86,
+      "signals": 87,
       "timeouts": 4,
       "wins": 42
     },
@@ -16012,9 +16093,9 @@
   },
   "starvation": {
     "last_relief_at": "2026-12-20T10:01:48.324469+00:00",
-    "last_signal_at": "2026-12-20T22:45:34.306146+00:00",
+    "last_signal_at": "2026-12-21T01:15:37.978167+00:00",
     "relief_count": 5,
-    "scans_since_signal": 9
+    "scans_since_signal": 0
   },
   "trade_archive": {
     "features": [
