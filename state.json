@@ -4,7 +4,7 @@
     "NEAR-1797806734-4091": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 6,
+      "bars_open": 7,
       "bars_to_activate": 0,
       "confidence": 73.15,
       "engine_name": "PRISM",
@@ -33,7 +33,7 @@
       "grade": "C",
       "higher_timeframe_alignment": true,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1797811200000,
+      "last_checked_candle_t": 1797812100000,
       "market_regime": "Strong Bear Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -15815,7 +15815,7 @@
     "vwap": 0.05263157894736842
   },
   "last_daily_summary_date": "2026-12-20",
-  "last_run_at": "2026-12-21T00:15:39.184327+00:00",
+  "last_run_at": "2026-12-21T00:30:46.515962+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -16014,7 +16014,7 @@
     "last_relief_at": "2026-12-20T10:01:48.324469+00:00",
     "last_signal_at": "2026-12-20T22:45:34.306146+00:00",
     "relief_count": 5,
-    "scans_since_signal": 6
+    "scans_since_signal": 7
   },
   "trade_archive": {
     "features": [
