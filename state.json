@@ -4,7 +4,7 @@
     "AVAX-1797815737-6684": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 7,
+      "bars_open": 8,
       "bars_to_activate": 0,
       "confidence": 70.51,
       "engine_name": "PRISM",
@@ -32,7 +32,7 @@
       "grade": "C",
       "higher_timeframe_alignment": true,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1797821100000,
+      "last_checked_candle_t": 1797822000000,
       "market_regime": "Strong Bear Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -82,10 +82,88 @@
       "trend": "Bearish",
       "win_probability": 0.3571
     },
+    "ETH-1797822955-2581": {
+      "activated": true,
+      "asset_class": "crypto",
+      "bars_open": 0,
+      "bars_to_activate": 0,
+      "confidence": 70.52,
+      "engine_name": "PRISM",
+      "engine_version": "1.1.6",
+      "entry": 1506.6,
+      "entry_model": "market",
+      "exit_model": "full_exit_at_tp1",
+      "fired_features": [
+        "adx",
+        "atr_stop_quality",
+        "bollinger_bands",
+        "bos",
+        "breaker_block",
+        "ema_stack",
+        "fair_value_gap",
+        "liquidity_sweep",
+        "mitigation_block",
+        "rsi",
+        "sma_trend"
+      ],
+      "generated_at": "2026-12-21T03:15:52.374974+00:00",
+      "grade": "C",
+      "higher_timeframe_alignment": true,
+      "holding_time": "6-24 hours",
+      "last_checked_candle_t": 1797822000000,
+      "market_regime": "Strong Bear Trend",
+      "position_sizing": {
+        "method": "fixed_risk_pct",
+        "notes": [
+          "Position trimmed to respect portfolio exposure cap."
+        ],
+        "risk_amount": 100.0,
+        "risk_pct_of_equity": 1.0,
+        "size_units": 1.659365
+      },
+      "reasons": [
+        "EMA stack bearish (20<50<200)",
+        "SMA50 below SMA200",
+        "Price above session VWAP",
+        "50-bar linear regression slope negative",
+        "Structure printing lower-highs/lower-lows",
+        "Internal structure aligned with external (major) structure",
+        "Close 1506.6 broke below prior swing low 1510.8 (BOS, continuation)",
+        "MACD histogram momentum: flat",
+        "bearish breaker block supporting the setup",
+        "bearish mitigation block reacted to price",
+        "Aligned bearish fair value gap present",
+        "PDL (1515.3) swept then closed back inside range"
+      ],
+      "risk_reward": 1.5,
+      "scores": {
+        "liquidity": 11.22,
+        "momentum": 4.17,
+        "risk": 2.92,
+        "structure": 13.89,
+        "trend": 31.25,
+        "volatility": 7.08,
+        "volume": 0.0
+      },
+      "signal": "SHORT",
+      "signal_id": "ETH-1797822955-2581",
+      "status": "Activated",
+      "stop_loss": 1523.995797,
+      "symbol": "ETH",
+      "take_profit": [
+        1480.506304,
+        1463.110507,
+        1437.016812
+      ],
+      "telegram_message_id": 11878,
+      "timeframe": "15M",
+      "trend": "Bearish",
+      "win_probability": 0.3571
+    },
     "NEAR-1797806734-4091": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 17,
+      "bars_open": 18,
       "bars_to_activate": 0,
       "confidence": 73.15,
       "engine_name": "PRISM",
@@ -114,7 +192,7 @@
       "grade": "C",
       "higher_timeframe_alignment": true,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1797821100000,
+      "last_checked_candle_t": 1797822000000,
       "market_regime": "Strong Bear Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -15498,7 +15576,7 @@
       "feature_adjustments_count": 0,
       "losses": 0,
       "rr_list": [],
-      "signals": 1,
+      "signals": 2,
       "wins": 0
     }
   },
@@ -15896,7 +15974,7 @@
     "vwap": 0.05263157894736842
   },
   "last_daily_summary_date": "2026-12-20",
-  "last_run_at": "2026-12-21T03:01:46.968266+00:00",
+  "last_run_at": "2026-12-21T03:15:55.541553+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -15928,7 +16006,7 @@
     },
     "ETH": {
       "losses": 4,
-      "signals": 8,
+      "signals": 9,
       "timeouts": 1,
       "wins": 3
     },
@@ -16055,7 +16133,7 @@
     },
     "Strong Bear Trend": {
       "losses": 39,
-      "signals": 87,
+      "signals": 88,
       "timeouts": 4,
       "wins": 42
     },
@@ -16093,9 +16171,9 @@
   },
   "starvation": {
     "last_relief_at": "2026-12-20T10:01:48.324469+00:00",
-    "last_signal_at": "2026-12-21T01:15:37.978167+00:00",
+    "last_signal_at": "2026-12-21T03:15:55.527042+00:00",
     "relief_count": 5,
-    "scans_since_signal": 7
+    "scans_since_signal": 0
   },
   "trade_archive": {
     "features": [
