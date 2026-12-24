@@ -4,7 +4,7 @@
     "DOGE-1798085752-9715": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 37,
+      "bars_open": 38,
       "bars_to_activate": 0,
       "confidence": 79.77,
       "engine_name": "PRISM",
@@ -34,7 +34,7 @@
       "grade": "C",
       "higher_timeframe_alignment": true,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1798118100000,
+      "last_checked_candle_t": 1798119000000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -87,7 +87,7 @@
     "SOL-1798101050-4311": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 20,
+      "bars_open": 21,
       "bars_to_activate": 0,
       "confidence": 72.25,
       "engine_name": "PRISM",
@@ -117,7 +117,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1798118100000,
+      "last_checked_candle_t": 1798119000000,
       "market_regime": "Breakout",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -170,7 +170,7 @@
     "xyz:SILVER-1798093849-7860": {
       "activated": true,
       "asset_class": "precious_metal",
-      "bars_open": 28,
+      "bars_open": 29,
       "bars_to_activate": 0,
       "confidence": 70.84,
       "engine_name": "PRISM",
@@ -196,7 +196,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1798118100000,
+      "last_checked_candle_t": 1798119000000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -16633,7 +16633,7 @@
     "vwap": 0.019517010015232546
   },
   "last_daily_summary_date": "2026-12-24",
-  "last_run_at": "2026-12-24T13:30:48.974124+00:00",
+  "last_run_at": "2026-12-24T13:45:36.228164+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -16832,7 +16832,7 @@
     "last_relief_at": "2026-12-24T03:30:44.112300+00:00",
     "last_signal_at": "2026-12-24T08:45:41.650990+00:00",
     "relief_count": 6,
-    "scans_since_signal": 19
+    "scans_since_signal": 20
   },
   "trade_archive": {
     "features": [
