@@ -4,7 +4,7 @@
     "DOGE-1798085752-9715": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 1,
+      "bars_open": 2,
       "bars_to_activate": 0,
       "confidence": 79.77,
       "engine_name": "PRISM",
@@ -34,7 +34,7 @@
       "grade": "C",
       "higher_timeframe_alignment": true,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1798085700000,
+      "last_checked_candle_t": 1798086600000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -16112,7 +16112,7 @@
     "vwap": 0.05263157894736842
   },
   "last_daily_summary_date": "2026-12-23",
-  "last_run_at": "2026-12-24T04:30:46.989421+00:00",
+  "last_run_at": "2026-12-24T04:45:35.238164+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -16311,7 +16311,7 @@
     "last_relief_at": "2026-12-24T03:30:44.112300+00:00",
     "last_signal_at": "2026-12-24T04:15:52.837867+00:00",
     "relief_count": 6,
-    "scans_since_signal": 1
+    "scans_since_signal": 2
   },
   "trade_archive": {
     "features": [
