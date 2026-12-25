@@ -4,7 +4,7 @@
     "xyz:SILVER-1798093849-7860": {
       "activated": true,
       "asset_class": "precious_metal",
-      "bars_open": 70,
+      "bars_open": 71,
       "bars_to_activate": 0,
       "confidence": 70.84,
       "engine_name": "PRISM",
@@ -30,7 +30,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1798155900000,
+      "last_checked_candle_t": 1798156800000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -16651,7 +16651,7 @@
     "vwap": 0.017088099391845243
   },
   "last_daily_summary_date": "2026-12-24",
-  "last_run_at": "2026-12-25T00:01:57.456073+00:00",
+  "last_run_at": "2026-12-25T00:15:41.482676+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -16850,7 +16850,7 @@
     "last_relief_at": "2026-12-24T03:30:44.112300+00:00",
     "last_signal_at": "2026-12-24T08:45:41.650990+00:00",
     "relief_count": 6,
-    "scans_since_signal": 61
+    "scans_since_signal": 62
   },
   "trade_archive": {
     "features": [
