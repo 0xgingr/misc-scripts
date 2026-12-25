@@ -16671,7 +16671,7 @@
     "vwap": 0.014044595360578975
   },
   "last_daily_summary_date": "2026-12-25",
-  "last_run_at": "2026-12-25T17:01:50.211031+00:00",
+  "last_run_at": "2026-12-25T17:15:40.810763+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -16864,7 +16864,7 @@
       }
     },
     "overall_win_rate": 0.4809,
-    "rolling_30d_win_rate": 0.3667,
+    "rolling_30d_win_rate": 0.3729,
     "warnings": [
       "Features currently disabled due to sustained underperformance: breaker_block"
     ]
@@ -16873,7 +16873,7 @@
     "last_relief_at": "2026-12-24T03:30:44.112300+00:00",
     "last_signal_at": "2026-12-24T08:45:41.650990+00:00",
     "relief_count": 6,
-    "scans_since_signal": 129
+    "scans_since_signal": 130
   },
   "trade_archive": {
     "features": [
