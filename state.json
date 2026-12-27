@@ -4,7 +4,7 @@
     "SOL-1798395335-2574": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 3,
+      "bars_open": 4,
       "bars_to_activate": 0,
       "confidence": 73.01,
       "engine_name": "PRISM",
@@ -33,7 +33,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "4-18 hours",
-      "last_checked_candle_t": 1798397100000,
+      "last_checked_candle_t": 1798398000000,
       "market_regime": "High Volatility",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -16861,7 +16861,7 @@
     "vwap": 0.05263157894736842
   },
   "last_daily_summary_date": "2026-12-27",
-  "last_run_at": "2026-12-27T19:01:49.957805+00:00",
+  "last_run_at": "2026-12-27T19:15:46.646029+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -17061,7 +17061,7 @@
     "last_relief_at": "2026-12-27T09:01:46.027808+00:00",
     "last_signal_at": "2026-12-27T18:15:35.187416+00:00",
     "relief_count": 7,
-    "scans_since_signal": 3
+    "scans_since_signal": 4
   },
   "trade_archive": {
     "features": [
