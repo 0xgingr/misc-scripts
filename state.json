@@ -1,6 +1,88 @@
 {
   "account_equity_reference": 10000.0,
-  "active_signals": {},
+  "active_signals": {
+    "AVAX-1798429540-8334": {
+      "activated": true,
+      "asset_class": "crypto",
+      "bars_open": 0,
+      "bars_to_activate": 0,
+      "confidence": 72.32,
+      "engine_name": "PRISM",
+      "engine_version": "1.1.6",
+      "entry": 5.6373,
+      "entry_model": "market",
+      "exit_model": "full_exit_at_tp1",
+      "fired_features": [
+        "adx",
+        "atr_stop_quality",
+        "bollinger_bands",
+        "bos",
+        "breaker_block",
+        "ema_stack",
+        "fair_value_gap",
+        "liquidity_sweep",
+        "macd",
+        "mitigation_block",
+        "order_block",
+        "rsi",
+        "sma_trend",
+        "vwap"
+      ],
+      "generated_at": "2026-12-28T03:45:38.548856+00:00",
+      "grade": "C",
+      "higher_timeframe_alignment": true,
+      "holding_time": "6-24 hours",
+      "last_checked_candle_t": 1798428600000,
+      "market_regime": "Strong Bear Trend",
+      "position_sizing": {
+        "method": "fixed_risk_pct",
+        "notes": [
+          "Position trimmed to respect portfolio exposure cap."
+        ],
+        "risk_amount": 100.0,
+        "risk_pct_of_equity": 1.0,
+        "size_units": 443.474713
+      },
+      "reasons": [
+        "EMA stack bearish (20<50<200)",
+        "SMA50 below SMA200",
+        "Price below session VWAP",
+        "50-bar linear regression slope negative",
+        "Structure printing lower-highs/lower-lows",
+        "Internal structure aligned with external (major) structure",
+        "Close 5.6373 broke below prior swing low 5.6478 (BOS, continuation)",
+        "MACD histogram momentum: accelerating",
+        "Regular bullish RSI divergence at last two swing pivots",
+        "Hidden bearish RSI divergence at last two swing pivots",
+        "Fresh bearish order block supporting the setup",
+        "bearish breaker block supporting the setup"
+      ],
+      "risk_reward": 1.5,
+      "scores": {
+        "liquidity": 10.98,
+        "momentum": 9.08,
+        "risk": 4.63,
+        "structure": 11.38,
+        "trend": 29.74,
+        "volatility": 6.51,
+        "volume": 0.0
+      },
+      "signal": "SHORT",
+      "signal_id": "AVAX-1798429540-8334",
+      "status": "Activated",
+      "stop_loss": 5.643775,
+      "symbol": "AVAX",
+      "take_profit": [
+        5.627588,
+        5.621114,
+        5.611402
+      ],
+      "telegram_message_id": 12113,
+      "timeframe": "15M",
+      "trend": "Bearish",
+      "win_probability": 0.3571
+    }
+  },
   "breaker": {
     "reason": null,
     "rebaselined_at": "2026-12-01T22:00:43.768597+00:00",
@@ -16655,7 +16737,7 @@
       "feature_adjustments_count": 0,
       "losses": 0,
       "rr_list": [],
-      "signals": 0,
+      "signals": 1,
       "wins": 0
     }
   },
@@ -17053,7 +17135,7 @@
     "vwap": 0.03555308889463326
   },
   "last_daily_summary_date": "2026-12-27",
-  "last_run_at": "2026-12-28T03:30:47.144304+00:00",
+  "last_run_at": "2026-12-28T03:45:40.898909+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -17064,7 +17146,7 @@
     },
     "AVAX": {
       "losses": 4,
-      "signals": 7,
+      "signals": 8,
       "wins": 3
     },
     "BNB": {
@@ -17213,7 +17295,7 @@
     },
     "Strong Bear Trend": {
       "losses": 41,
-      "signals": 88,
+      "signals": 89,
       "timeouts": 4,
       "wins": 43
     },
@@ -17251,9 +17333,9 @@
   },
   "starvation": {
     "last_relief_at": "2026-12-27T09:01:46.027808+00:00",
-    "last_signal_at": "2026-12-27T19:30:51.653914+00:00",
+    "last_signal_at": "2026-12-28T03:45:40.878320+00:00",
     "relief_count": 7,
-    "scans_since_signal": 32
+    "scans_since_signal": 0
   },
   "trade_archive": {
     "features": [
