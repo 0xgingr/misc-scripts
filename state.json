@@ -4,7 +4,7 @@
     "BNB-1798691451-1762": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 33,
+      "bars_open": 34,
       "bars_to_activate": 0,
       "confidence": 71.2,
       "engine_name": "PRISM",
@@ -31,7 +31,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1798720200000,
+      "last_checked_candle_t": 1798721100000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -84,7 +84,7 @@
     "xyz:BRENTOIL-1798706742-8276": {
       "activated": true,
       "asset_class": "commodity",
-      "bars_open": 16,
+      "bars_open": 17,
       "bars_to_activate": 0,
       "confidence": 75.39,
       "engine_name": "PRISM",
@@ -113,7 +113,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1798720200000,
+      "last_checked_candle_t": 1798721100000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -161,6 +161,85 @@
       "telegram_message_id": 12229,
       "timeframe": "15M",
       "trend": "Bullish",
+      "win_probability": 0.3571
+    },
+    "xyz:SP500-1798722115-7284": {
+      "activated": true,
+      "asset_class": "index",
+      "bars_open": 0,
+      "bars_to_activate": 0,
+      "confidence": 71.05,
+      "engine_name": "PRISM",
+      "engine_version": "1.1.6",
+      "entry": 7289.3,
+      "entry_model": "market",
+      "exit_model": "full_exit_at_tp1",
+      "fired_features": [
+        "bos",
+        "breaker_block",
+        "cmf",
+        "donchian_channels",
+        "ema_stack",
+        "equal_highs_lows",
+        "fair_value_gap",
+        "liquidity_sweep",
+        "mitigation_block",
+        "rsi",
+        "sma_trend",
+        "vwap"
+      ],
+      "generated_at": "2026-12-31T13:00:51.380869+00:00",
+      "grade": "C",
+      "higher_timeframe_alignment": true,
+      "holding_time": "6-24 hours",
+      "last_checked_candle_t": 1798721100000,
+      "market_regime": "Breakout",
+      "position_sizing": {
+        "method": "fixed_risk_pct",
+        "notes": [
+          "Position trimmed to respect portfolio exposure cap."
+        ],
+        "risk_amount": 100.0,
+        "risk_pct_of_equity": 1.0,
+        "size_units": 0.342968
+      },
+      "reasons": [
+        "EMA stack bearish (20<50<200)",
+        "SMA50 below SMA200",
+        "Price below session VWAP",
+        "50-bar linear regression slope negative",
+        "Structure printing lower-highs/lower-lows",
+        "Internal structure aligned with external (major) structure",
+        "Close 7289.3 broke below prior swing low 7290.8 (BOS, continuation)",
+        "MACD histogram momentum: decelerating",
+        "Regular bullish RSI divergence at last two swing pivots",
+        "Hidden bearish RSI divergence at last two swing pivots",
+        "bearish breaker block supporting the setup",
+        "bearish mitigation block reacted to price"
+      ],
+      "risk_reward": 1.5,
+      "scores": {
+        "liquidity": 14.63,
+        "momentum": 5.85,
+        "risk": 4.43,
+        "structure": 13.37,
+        "trend": 26.61,
+        "volatility": 2.44,
+        "volume": 3.73
+      },
+      "signal": "SHORT",
+      "signal_id": "xyz:SP500-1798722115-7284",
+      "status": "Activated",
+      "stop_loss": 7300.448088,
+      "symbol": "xyz:SP500",
+      "take_profit": [
+        7272.577869,
+        7261.429781,
+        7244.70765
+      ],
+      "telegram_message_id": 12246,
+      "timeframe": "15M",
+      "trend": "Bearish",
       "win_probability": 0.3571
     }
   },
@@ -16944,7 +17023,7 @@
       "feature_adjustments_count": 1,
       "losses": 0,
       "rr_list": [],
-      "signals": 2,
+      "signals": 3,
       "wins": 0
     }
   },
@@ -17342,7 +17421,7 @@
     "vwap": 0.05263157894736842
   },
   "last_daily_summary_date": "2026-12-31",
-  "last_run_at": "2026-12-31T12:45:39.132932+00:00",
+  "last_run_at": "2026-12-31T13:01:55.320128+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -17444,7 +17523,7 @@
     },
     "xyz:SP500": {
       "losses": 4,
-      "signals": 7,
+      "signals": 8,
       "wins": 3
     },
     "xyz:XYZ100": {
@@ -17456,7 +17535,7 @@
   "per_regime_stats": {
     "Breakout": {
       "losses": 7,
-      "signals": 13,
+      "signals": 14,
       "wins": 6
     },
     "Compression": {
@@ -17540,9 +17619,9 @@
   },
   "starvation": {
     "last_relief_at": "2026-12-31T04:01:49.981915+00:00",
-    "last_signal_at": "2026-12-31T08:45:42.234100+00:00",
+    "last_signal_at": "2026-12-31T13:01:55.301741+00:00",
     "relief_count": 8,
-    "scans_since_signal": 16
+    "scans_since_signal": 0
   },
   "trade_archive": {
     "features": [
