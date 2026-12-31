@@ -4,7 +4,7 @@
     "BNB-1798691451-1762": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 30,
+      "bars_open": 31,
       "bars_to_activate": 0,
       "confidence": 71.2,
       "engine_name": "PRISM",
@@ -31,7 +31,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1798717500000,
+      "last_checked_candle_t": 1798718400000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -84,7 +84,7 @@
     "xyz:BRENTOIL-1798706742-8276": {
       "activated": true,
       "asset_class": "commodity",
-      "bars_open": 13,
+      "bars_open": 14,
       "bars_to_activate": 0,
       "confidence": 75.39,
       "engine_name": "PRISM",
@@ -113,7 +113,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1798717500000,
+      "last_checked_candle_t": 1798718400000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -17342,7 +17342,7 @@
     "vwap": 0.05263157894736842
   },
   "last_daily_summary_date": "2026-12-31",
-  "last_run_at": "2026-12-31T12:01:54.995469+00:00",
+  "last_run_at": "2026-12-31T12:15:39.121721+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -17542,7 +17542,7 @@
     "last_relief_at": "2026-12-31T04:01:49.981915+00:00",
     "last_signal_at": "2026-12-31T08:45:42.234100+00:00",
     "relief_count": 8,
-    "scans_since_signal": 13
+    "scans_since_signal": 14
   },
   "trade_archive": {
     "features": [
