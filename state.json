@@ -4,7 +4,7 @@
     "BNB-1798691451-1762": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 16,
+      "bars_open": 17,
       "bars_to_activate": 0,
       "confidence": 71.2,
       "engine_name": "PRISM",
@@ -31,7 +31,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1798704900000,
+      "last_checked_candle_t": 1798705800000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -77,6 +77,88 @@
         490.08769
       ],
       "telegram_message_id": 12213,
+      "timeframe": "15M",
+      "trend": "Bullish",
+      "win_probability": 0.3571
+    },
+    "xyz:BRENTOIL-1798706742-8276": {
+      "activated": true,
+      "asset_class": "commodity",
+      "bars_open": 0,
+      "bars_to_activate": 0,
+      "confidence": 75.39,
+      "engine_name": "PRISM",
+      "engine_version": "1.1.6",
+      "entry": 88.557,
+      "entry_model": "market",
+      "exit_model": "full_exit_at_tp1",
+      "fired_features": [
+        "adx",
+        "atr_stop_quality",
+        "bollinger_bands",
+        "bos",
+        "breaker_block",
+        "cmf",
+        "donchian_channels",
+        "ema_stack",
+        "equal_highs_lows",
+        "fair_value_gap",
+        "liquidity_sweep",
+        "macd",
+        "mitigation_block",
+        "order_block",
+        "vwap"
+      ],
+      "generated_at": "2026-12-31T08:45:40.493670+00:00",
+      "grade": "C",
+      "higher_timeframe_alignment": false,
+      "holding_time": "6-24 hours",
+      "last_checked_candle_t": 1798705800000,
+      "market_regime": "Strong Bull Trend",
+      "position_sizing": {
+        "method": "fixed_risk_pct",
+        "notes": [
+          "Position trimmed to respect portfolio exposure cap."
+        ],
+        "risk_amount": 100.0,
+        "risk_pct_of_equity": 1.0,
+        "size_units": 28.230405
+      },
+      "reasons": [
+        "EMA stack bullish (20>50>200)",
+        "SMA50 below SMA200",
+        "Price above session VWAP",
+        "50-bar linear regression slope positive",
+        "Structure printing higher-highs/higher-lows",
+        "Internal structure aligned with external (major) structure",
+        "Close 88.557 broke above prior swing high 88.083 (BOS, continuation)",
+        "MACD histogram momentum: accelerating",
+        "Regular bearish RSI divergence at last two swing pivots",
+        "Hidden bullish RSI divergence at last two swing pivots",
+        "Fresh bullish order block supporting the setup",
+        "bullish breaker block supporting the setup"
+      ],
+      "risk_reward": 1.5,
+      "scores": {
+        "liquidity": 10.63,
+        "momentum": 6.67,
+        "risk": 1.85,
+        "structure": 13.89,
+        "trend": 31.25,
+        "volatility": 7.87,
+        "volume": 3.24
+      },
+      "signal": "LONG",
+      "signal_id": "xyz:BRENTOIL-1798706742-8276",
+      "status": "Activated",
+      "stop_loss": 87.691307,
+      "symbol": "xyz:BRENTOIL",
+      "take_profit": [
+        89.85554,
+        90.721233,
+        92.019772
+      ],
+      "telegram_message_id": 12229,
       "timeframe": "15M",
       "trend": "Bullish",
       "win_probability": 0.3571
@@ -16862,7 +16944,7 @@
       "feature_adjustments_count": 1,
       "losses": 0,
       "rr_list": [],
-      "signals": 1,
+      "signals": 2,
       "wins": 0
     }
   },
@@ -17260,7 +17342,7 @@
     "vwap": 0.05263157894736842
   },
   "last_daily_summary_date": "2026-12-31",
-  "last_run_at": "2026-12-31T08:30:49.348732+00:00",
+  "last_run_at": "2026-12-31T08:45:42.254880+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -17339,7 +17421,7 @@
     },
     "xyz:BRENTOIL": {
       "losses": 3,
-      "signals": 8,
+      "signals": 9,
       "wins": 5
     },
     "xyz:COPPER": {
@@ -17426,7 +17508,7 @@
     },
     "Strong Bull Trend": {
       "losses": 24,
-      "signals": 40,
+      "signals": 41,
       "timeouts": 2,
       "wins": 13
     },
@@ -17458,9 +17540,9 @@
   },
   "starvation": {
     "last_relief_at": "2026-12-31T04:01:49.981915+00:00",
-    "last_signal_at": "2026-12-31T04:30:51.270277+00:00",
+    "last_signal_at": "2026-12-31T08:45:42.234100+00:00",
     "relief_count": 8,
-    "scans_since_signal": 16
+    "scans_since_signal": 0
   },
   "trade_archive": {
     "features": [
