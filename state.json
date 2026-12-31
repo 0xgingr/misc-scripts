@@ -4,7 +4,7 @@
     "xyz:BRENTOIL-1798706742-8276": {
       "activated": true,
       "asset_class": "commodity",
-      "bars_open": 23,
+      "bars_open": 24,
       "bars_to_activate": 0,
       "confidence": 75.39,
       "engine_name": "PRISM",
@@ -33,7 +33,7 @@
       "grade": "C",
       "higher_timeframe_alignment": false,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1798726500000,
+      "last_checked_candle_t": 1798727400000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -17443,7 +17443,7 @@
     "vwap": 0.040274738832018035
   },
   "last_daily_summary_date": "2026-12-31",
-  "last_run_at": "2026-12-31T14:30:50.738191+00:00",
+  "last_run_at": "2026-12-31T14:45:55.812415+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -17643,7 +17643,7 @@
     "last_relief_at": "2026-12-31T04:01:49.981915+00:00",
     "last_signal_at": "2026-12-31T13:01:55.301741+00:00",
     "relief_count": 8,
-    "scans_since_signal": 6
+    "scans_since_signal": 7
   },
   "trade_archive": {
     "features": [
