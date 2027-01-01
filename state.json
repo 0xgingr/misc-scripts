@@ -17455,7 +17455,7 @@
     "vwap": 0.032843216228725575
   },
   "last_daily_summary_date": "2026-12-31",
-  "last_run_at": "2027-01-01T03:15:34.823653+00:00",
+  "last_run_at": "2027-01-01T03:34:11.143700+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -17648,14 +17648,14 @@
       }
     },
     "overall_win_rate": 0.466,
-    "rolling_30d_win_rate": 0.3902,
+    "rolling_30d_win_rate": 0.375,
     "warnings": []
   },
   "starvation": {
     "last_relief_at": "2026-12-31T04:01:49.981915+00:00",
     "last_signal_at": "2026-12-31T13:01:55.301741+00:00",
     "relief_count": 8,
-    "scans_since_signal": 57
+    "scans_since_signal": 58
   },
   "trade_archive": {
     "features": [
