@@ -4,7 +4,7 @@
     "HYPE-1798810247-8758": {
       "activated": true,
       "asset_class": "crypto",
-      "bars_open": 27,
+      "bars_open": 28,
       "bars_to_activate": 0,
       "confidence": 74.0,
       "engine_name": "PRISM",
@@ -34,7 +34,7 @@
       "grade": "C",
       "higher_timeframe_alignment": true,
       "holding_time": "6-24 hours",
-      "last_checked_candle_t": 1798833600000,
+      "last_checked_candle_t": 1798834500000,
       "market_regime": "Strong Bull Trend",
       "position_sizing": {
         "method": "fixed_risk_pct",
@@ -17539,7 +17539,7 @@
     "vwap": 0.032843216228725575
   },
   "last_daily_summary_date": "2027-01-01",
-  "last_run_at": "2027-01-01T20:15:32.256598+00:00",
+  "last_run_at": "2027-01-01T20:30:44.405767+00:00",
   "pending_notifications": [],
   "per_asset_stats": {
     "AAVE": {
@@ -17739,7 +17739,7 @@
     "last_relief_at": "2026-12-31T04:01:49.981915+00:00",
     "last_signal_at": "2027-01-01T13:30:47.804310+00:00",
     "relief_count": 8,
-    "scans_since_signal": 27
+    "scans_since_signal": 28
   },
   "trade_archive": {
     "features": [
